@@ -8,13 +8,19 @@
  * Text Domain:   carbon-offset
  * Requires WP:   5.0
  * Requires PHP:  5.6
+ * License:       MIT
+ * License URI:   https://opensource.org/licenses/MIT
  *
  * @package   Carbon Offset
  * @author    Ari Stathopoulos (@aristath)
  * @copyright Copyright (c) 2019, Ari Stathopoulos (@aristath)
- * @license   https://opensource.org/licenses/GPL-2.0
+ * @license   https://opensource.org/licenses/MIT
  * @since     1.0.0
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 define( 'CARBON_OFFSET_PLUGIN_FILE', __FILE__ );
 
