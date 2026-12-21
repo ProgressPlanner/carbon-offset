@@ -3,7 +3,7 @@
   "type": "wordpress-plugin",
   "description": "Carbon Footprint Offsetting for WordPress sites.",
   "homepage": "https://wplemon.com",
-  "license": "GPLv2 or later",
+  "license": "MIT",
   "authors": [{
     "name": "aristath",
     "email": "aristath@gmail.com",
